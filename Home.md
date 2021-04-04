@@ -79,7 +79,7 @@ body{
      font weight: lighter;
 }
 h1,h2,h3 {
-      front family: 'Helvetica'
+      front family: 'Roboto'
 }
 h1{
         color: #4d4646;
